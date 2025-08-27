@@ -1,0 +1,1 @@
+This dashboard visualizes the past sales of a business, how much profit was made over the years, the products that sells more and which payment method customers prefers more. This Data was analyzed using pivot table in Excel. 
